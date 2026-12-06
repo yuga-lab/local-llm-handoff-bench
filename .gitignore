@@ -1,0 +1,3 @@
+convs/
+results*/*.txt
+__pycache__/
