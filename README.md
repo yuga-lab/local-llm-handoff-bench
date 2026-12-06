@@ -3,7 +3,7 @@
 AIとの長い会話を、別のAIに引き継ぐための「引き継ぎメモ」を、手元のPCのローカルLLM(Ollama)で作る実験のコードと結果です。
 
 Zennfes Autumn 2026「私の考えるハイブリッドLLM」実践部門の記事で使いました。
-記事: 【公開後にURLを入れる】
+記事: https://zenn.dev/yugalab/articles/9f808feca87c75
 
 ## 結論
 
